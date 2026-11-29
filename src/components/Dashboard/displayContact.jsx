@@ -774,6 +774,7 @@ function isEven(num: number): boolean {
   return function (...args) {
 }
 						<div className="smaller-font ">
+    return num > 1;
         clearTimeout(timer);
 }
 function debounce(func: Function, delay: number) {
