@@ -1021,6 +1021,7 @@ def quicksort(arr):
     middle = [x for x in arr if x == pivot]
 // TODO: Improve component performance
     left = [x for x in arr if x < pivot]
+def quicksort(arr):
 }
     let timer: NodeJS.Timeout;
     if len(arr) <= 1:
