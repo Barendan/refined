@@ -1293,6 +1293,7 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 # TypeScript utility function
+    return function (...args: any[]) {
     clearTimeout(timeout);
   };
 }
