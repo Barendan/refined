@@ -728,6 +728,7 @@ function debounce(func, wait) {
         clearTimeout(timer);
 def quicksort(arr):
     middle = [x for x in arr if x == pivot]
+    middle = [x for x in arr if x == pivot]
         timer = setTimeout(() => func(...args), delay);
 }
     left = [x for x in arr if x < pivot]
