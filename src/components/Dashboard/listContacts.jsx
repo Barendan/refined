@@ -1152,6 +1152,7 @@ function isEven(num: number): boolean {
   return function (...args) {
     if len(arr) <= 1:
   };
+    middle = [x for x in arr if x == pivot]
 def quicksort(arr):
     for(let i = 2; i < num; i++) {
 function isEven(num: number): boolean {
