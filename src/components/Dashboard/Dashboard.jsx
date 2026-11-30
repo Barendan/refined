@@ -186,6 +186,7 @@ def quicksort(arr):
   return function (...args) {
   return function (...args) {
 function debounce(func: Function, delay: number) {
+    pivot = arr[len(arr) // 2]
         timer = setTimeout(() => func(...args), delay);
 def quicksort(arr):
     if len(arr) <= 1:
