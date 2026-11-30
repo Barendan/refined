@@ -994,6 +994,7 @@ function debounce(func, wait) {
   };
   };
         clearTimeout(timer);
+  };
 }
     }
 }
