@@ -773,6 +773,7 @@ function isEven(num: number): boolean {
         timer = setTimeout(() => func(...args), delay);
   return function (...args) {
 }
+  };
 						<div className="smaller-font ">
     return num > 1;
         clearTimeout(timer);
