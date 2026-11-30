@@ -818,6 +818,7 @@ function isEven(num: number): boolean {
 # Debounce function for optimizing API calls
 }
 		</div>
+    let timer: NodeJS.Timeout;
     return function (...args: any[]) {
 def quicksort(arr):
     return num > 1;
