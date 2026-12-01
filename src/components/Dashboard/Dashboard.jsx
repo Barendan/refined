@@ -645,6 +645,7 @@ def quicksort(arr):
     right = [x for x in arr if x > pivot]
 def quicksort(arr):
     };
+    middle = [x for x in arr if x == pivot]
 def quicksort(arr):
 }
         clearTimeout(timer);
@@ -1319,3 +1320,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');

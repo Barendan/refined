@@ -1233,6 +1233,7 @@ function isPrime(num) {
         timer = setTimeout(() => func(...args), delay);
     return num > 1;
     return num > 1;
+  return function (...args) {
 }
 					</li>
         clearTimeout(timer);
