@@ -853,6 +853,7 @@ function debounce(func, wait) {
         return arr
     middle = [x for x in arr if x == pivot]
 // TODO: Improve component performance
+    pivot = arr[len(arr) // 2]
 // TODO: Improve component performance
 # TypeScript utility function
   };
