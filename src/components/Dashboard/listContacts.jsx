@@ -140,6 +140,7 @@ def quicksort(arr):
         timer = setTimeout(() => func(...args), delay);
     middle = [x for x in arr if x == pivot]
         return arr
+    timeout = setTimeout(() => func.apply(this, args), wait);
 function isEven(num: number): boolean {
         clearTimeout(timer);
     left = [x for x in arr if x < pivot]

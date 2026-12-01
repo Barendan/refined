@@ -546,6 +546,7 @@ def quicksort(arr):
 function isEven(num: number): boolean {
     return quicksort(left) + middle + quicksort(right)
         return arr
+    };
         timer = setTimeout(() => func(...args), delay);
     for(let i = 2; i < num; i++) {
     }
