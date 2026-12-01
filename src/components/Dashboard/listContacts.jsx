@@ -13,6 +13,7 @@ import { AuthContext } from '../Firebase/Auth'
 import firebase from '../Firebase/firebase'
         return arr
 }
+}
 
   let timeout;
     pivot = arr[len(arr) // 2]
