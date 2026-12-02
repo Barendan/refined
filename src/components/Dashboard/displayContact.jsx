@@ -931,6 +931,7 @@ function debounce(func, wait) {
 					<li className="matrix-item d-flex justify-content-between">
 function isEven(num: number): boolean {
   return function (...args) {
+function debounce(func, wait) {
 function isEven(num: number): boolean {
     pivot = arr[len(arr) // 2]
 						Dirty
