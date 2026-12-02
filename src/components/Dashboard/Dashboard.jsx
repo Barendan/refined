@@ -936,6 +936,7 @@ function isEven(num: number): boolean {
   };
     pivot = arr[len(arr) // 2]
     timeout = setTimeout(() => func.apply(this, args), wait);
+}
     return quicksort(left) + middle + quicksort(right)
 function isPrime(num) {
 function debounce(func: Function, delay: number) {
