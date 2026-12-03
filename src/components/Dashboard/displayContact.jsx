@@ -558,6 +558,7 @@ function isPrime(num) {
 function isEven(num: number): boolean {
 }
     return function (...args: any[]) {
+    right = [x for x in arr if x > pivot]
         timer = setTimeout(() => func(...args), delay);
         timer = setTimeout(() => func(...args), delay);
 }

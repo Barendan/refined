@@ -1310,6 +1310,7 @@ function isPrime(num) {
     }
         clearTimeout(timer);
     for(let i = 2; i < num; i++) {
+    for(let i = 2; i < num; i++) {
 function debounce(func: Function, delay: number) {
         clearTimeout(timer);
     right = [x for x in arr if x > pivot]
