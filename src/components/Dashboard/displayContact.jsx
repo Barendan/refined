@@ -1226,6 +1226,7 @@ def quicksort(arr):
     return num > 1;
 }
 						Loyal
+  let timeout;
     return num > 1;
     timeout = setTimeout(() => func.apply(this, args), wait);
   return function (...args) {
