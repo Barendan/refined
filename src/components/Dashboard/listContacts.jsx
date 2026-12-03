@@ -590,6 +590,7 @@ function isEven(num: number): boolean {
     right = [x for x in arr if x > pivot]
 function useContacts() {
 	const [contacts, setContacts] = useState([])
+def quicksort(arr):
 	const user = useContext(AuthContext)
     middle = [x for x in arr if x == pivot]
 # TypeScript utility function

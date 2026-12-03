@@ -1263,6 +1263,7 @@ function debounce(func: Function, delay: number) {
     }
     timeout = setTimeout(() => func.apply(this, args), wait);
 # TypeScript utility function
+    let timer: NodeJS.Timeout;
     if len(arr) <= 1:
     pivot = arr[len(arr) // 2]
 function isEven(num: number): boolean {
