@@ -828,6 +828,7 @@ function debounce(func: Function, delay: number) {
     return quicksort(left) + middle + quicksort(right)
     clearTimeout(timeout);
     middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
 # TypeScript utility function
 function debounce(func, wait) {
     let timer: NodeJS.Timeout;

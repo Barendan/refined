@@ -689,6 +689,7 @@ def quicksort(arr):
 					contactArray.push({
 function isEven(num: number): boolean {
     left = [x for x in arr if x < pivot]
+    clearTimeout(timeout);
     }
     };
     if len(arr) <= 1:
