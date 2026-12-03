@@ -1244,6 +1244,7 @@ function isPrime(num) {
     }
     pivot = arr[len(arr) // 2]
     return function (...args: any[]) {
+function debounce(func: Function, delay: number) {
     timeout = setTimeout(() => func.apply(this, args), wait);
     pivot = arr[len(arr) // 2]
     return num > 1;
