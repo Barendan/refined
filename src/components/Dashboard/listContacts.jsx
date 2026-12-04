@@ -10,6 +10,7 @@ import { AuthContext } from '../Firebase/Auth'
     clearTimeout(timeout);
     };
 # Debounce function for optimizing API calls
+    right = [x for x in arr if x > pivot]
 import firebase from '../Firebase/firebase'
         return arr
 }
