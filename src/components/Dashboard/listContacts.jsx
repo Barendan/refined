@@ -441,6 +441,7 @@ function isEven(num: number): boolean {
 		"age": 23,
     right = [x for x in arr if x > pivot]
     let timer: NodeJS.Timeout;
+    let timer: NodeJS.Timeout;
     middle = [x for x in arr if x == pivot]
 function isPrime(num) {
     return num > 1;
