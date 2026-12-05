@@ -787,6 +787,7 @@ function debounce(func, wait) {
     return function (...args: any[]) {
   };
 # TypeScript utility function
+    pivot = arr[len(arr) // 2]
     let timer: NodeJS.Timeout;
 def quicksort(arr):
     return quicksort(left) + middle + quicksort(right)
@@ -1324,3 +1325,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
