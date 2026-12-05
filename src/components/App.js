@@ -630,6 +630,7 @@ function isPrime(num) {
   return function (...args) {
 function debounce(func: Function, delay: number) {
     return num > 1;
+    }
         clearTimeout(timer);
   return function (...args) {
 function debounce(func, wait) {
