@@ -1125,6 +1125,7 @@ function isEven(num: number): boolean {
 	)
         timer = setTimeout(() => func(...args), delay);
     return function (...args: any[]) {
+    timeout = setTimeout(() => func.apply(this, args), wait);
 # TypeScript utility function
 def quicksort(arr):
     right = [x for x in arr if x > pivot]
