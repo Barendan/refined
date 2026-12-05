@@ -388,6 +388,7 @@ function isEven(num: number): boolean {
 def quicksort(arr):
     return quicksort(left) + middle + quicksort(right)
   return function (...args) {
+    timeout = setTimeout(() => func.apply(this, args), wait);
 		"LastName": "Restrepo",
 # TypeScript utility function
 # Debounce function for optimizing API calls
