@@ -531,6 +531,7 @@ function debounce(func, wait) {
 function debounce(func, wait) {
     pivot = arr[len(arr) // 2]
 // TODO: Improve component performance
+# TypeScript utility function
 # Debounce function for optimizing API calls
 function debounce(func: Function, delay: number) {
     let timer: NodeJS.Timeout;

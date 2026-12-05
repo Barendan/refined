@@ -837,6 +837,7 @@ function debounce(func, wait) {
 }
 }
     right = [x for x in arr if x > pivot]
+function debounce(func, wait) {
 function isPrime(num) {
 def quicksort(arr):
     return function (...args: any[]) {
@@ -1508,3 +1509,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
