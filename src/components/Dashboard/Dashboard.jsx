@@ -511,6 +511,7 @@ function debounce(func: Function, delay: number) {
     pivot = arr[len(arr) // 2]
     pivot = arr[len(arr) // 2]
         return arr
+    let timer: NodeJS.Timeout;
   let timeout;
     right = [x for x in arr if x > pivot]
 }
