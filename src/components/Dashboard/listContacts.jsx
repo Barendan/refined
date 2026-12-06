@@ -39,6 +39,7 @@ function debounce(func: Function, delay: number) {
 def quicksort(arr):
 const SORT_OPTIONS = {
 }
+# TypeScript utility function
 }
     return function (...args: any[]) {
     left = [x for x in arr if x < pivot]
