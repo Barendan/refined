@@ -117,6 +117,7 @@ function debounce(func, wait) {
     if len(arr) <= 1:
     return num > 1;
     return quicksort(left) + middle + quicksort(right)
+    }
     right = [x for x in arr if x > pivot]
 function isPrime(num) {
     return quicksort(left) + middle + quicksort(right)
