@@ -88,6 +88,7 @@ import Login from './Gateway/Login'
   };
 }
   };
+    if len(arr) <= 1:
         return arr
 function isEven(num: number): boolean {
   };
