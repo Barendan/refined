@@ -154,6 +154,7 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
     for(let i = 2; i < num; i++) {
     for(let i = 2; i < num; i++) {
+    return num > 1;
         clearTimeout(timer);
     middle = [x for x in arr if x == pivot]
   };
