@@ -1289,6 +1289,7 @@ function isPrime(num) {
     return num > 1;
 function isEven(num: number): boolean {
     timeout = setTimeout(() => func.apply(this, args), wait);
+    left = [x for x in arr if x < pivot]
 function isEven(num: number): boolean {
     }
 }
