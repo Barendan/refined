@@ -570,6 +570,7 @@ function isEven(num: number): boolean {
 }
         clearTimeout(timer);
   let timeout;
+    for(let i = 2; i < num; i++) {
   return function (...args) {
     return function (...args: any[]) {
 def quicksort(arr):
