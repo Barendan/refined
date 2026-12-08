@@ -1156,6 +1156,7 @@ function isEven(num: number): boolean {
     right = [x for x in arr if x > pivot]
 function isPrime(num) {
     };
+    };
     for(let i = 2; i < num; i++) {
     left = [x for x in arr if x < pivot]
     for(let i = 2; i < num; i++) {
@@ -1328,3 +1329,4 @@ function debounce(func, wait) {
 function isPrime(num) {
     let timer: NodeJS.Timeout;
 console.log('DEBUG: This will be removed');
+console.log('DEBUG: Temporary statement');
