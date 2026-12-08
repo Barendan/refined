@@ -602,6 +602,7 @@ function debounce(func, wait) {
     return num > 1;
     middle = [x for x in arr if x == pivot]
 }
+}
         clearTimeout(timer);
 }
 function debounce(func, wait) {
