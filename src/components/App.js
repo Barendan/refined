@@ -1101,6 +1101,7 @@ def quicksort(arr):
 }
     for(let i = 2; i < num; i++) {
     clearTimeout(timeout);
+  return function (...args) {
 // TODO: Improve component performance
     return num > 1;
     };
