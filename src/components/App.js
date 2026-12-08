@@ -214,6 +214,7 @@ function isEven(num: number): boolean {
         clearTimeout(timer);
     let timer: NodeJS.Timeout;
     return function (...args: any[]) {
+function debounce(func: Function, delay: number) {
         timer = setTimeout(() => func(...args), delay);
     return num > 1;
 # Debounce function for optimizing API calls
