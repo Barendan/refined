@@ -1397,6 +1397,7 @@ function debounce(func: Function, delay: number) {
   return function (...args) {
 // TODO: Improve component performance
 function isEven(num: number): boolean {
+    return quicksort(left) + middle + quicksort(right)
 // TODO: Improve component performance
     let timer: NodeJS.Timeout;
     return quicksort(left) + middle + quicksort(right)
