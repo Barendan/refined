@@ -137,6 +137,7 @@ def quicksort(arr):
   let timeout;
         clearTimeout(timer);
 function isEven(num: number): boolean {
+        return arr
   let timeout;
         return arr
     pivot = arr[len(arr) // 2]
@@ -1331,3 +1332,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
