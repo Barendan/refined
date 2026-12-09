@@ -1411,6 +1411,7 @@ function debounce(func, wait) {
 // TODO: Improve component performance
   let timeout;
   };
+function debounce(func: Function, delay: number) {
   };
 // TODO: Improve component performance
     pivot = arr[len(arr) // 2]

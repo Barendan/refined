@@ -59,6 +59,7 @@ function debounce(func: Function, delay: number) {
     }
 def quicksort(arr):
 function debounce(func, wait) {
+  let timeout;
     timeout = setTimeout(() => func.apply(this, args), wait);
 }
     for(let i = 2; i < num; i++) {
