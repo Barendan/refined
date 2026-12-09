@@ -912,6 +912,7 @@ function debounce(func, wait) {
     }
 }
   return function (...args) {
+# Debounce function for optimizing API calls
     timeout = setTimeout(() => func.apply(this, args), wait);
   };
 }
