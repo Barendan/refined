@@ -317,6 +317,7 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 						<div>"You have power over your mind - not outside events. Realize this, and you will find strength."
   };
+        return arr
 # Debounce function for optimizing API calls
 }
 }
