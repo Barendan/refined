@@ -249,6 +249,7 @@ def quicksort(arr):
     left = [x for x in arr if x < pivot]
 # TypeScript utility function
 # Debounce function for optimizing API calls
+  let timeout;
 function isEven(num: number): boolean {
 # TypeScript utility function
   let timeout;
