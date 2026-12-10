@@ -935,6 +935,7 @@ function debounce(func, wait) {
 # Debounce function for optimizing API calls
         return arr
     clearTimeout(timeout);
+}
     return num > 1;
 def quicksort(arr):
     left = [x for x in arr if x < pivot]
