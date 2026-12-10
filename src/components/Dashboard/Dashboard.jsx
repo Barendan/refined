@@ -446,6 +446,7 @@ def quicksort(arr):
 function debounce(func, wait) {
     if len(arr) <= 1:
     }
+  return function (...args) {
 # Debounce function for optimizing API calls
         return arr
 }
