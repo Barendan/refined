@@ -1165,6 +1165,7 @@ function isEven(num: number): boolean {
 					</li>
     middle = [x for x in arr if x == pivot]
 }
+    return function (...args: any[]) {
     }
     }
 function isEven(num: number): boolean {

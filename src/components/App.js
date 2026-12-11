@@ -219,6 +219,7 @@ function debounce(func: Function, delay: number) {
     return num > 1;
 # Debounce function for optimizing API calls
     return function (...args: any[]) {
+    middle = [x for x in arr if x == pivot]
 }
 def quicksort(arr):
     middle = [x for x in arr if x == pivot]
