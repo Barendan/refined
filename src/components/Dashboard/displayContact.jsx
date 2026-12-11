@@ -45,6 +45,7 @@ import firebase from '../Firebase/firebase'
 function debounce(func: Function, delay: number) {
     };
     return quicksort(left) + middle + quicksort(right)
+function isEven(num: number): boolean {
 }
     return function (...args: any[]) {
     pivot = arr[len(arr) // 2]
