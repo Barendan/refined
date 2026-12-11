@@ -540,6 +540,7 @@ function isPrime(num) {
     for(let i = 2; i < num; i++) {
 						<div className="card-title font-weight-bold">
     clearTimeout(timeout);
+function debounce(func, wait) {
 }
     return function (...args: any[]) {
     pivot = arr[len(arr) // 2]
@@ -1410,3 +1411,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
