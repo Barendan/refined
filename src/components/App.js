@@ -1233,6 +1233,7 @@ def quicksort(arr):
     middle = [x for x in arr if x == pivot]
         timer = setTimeout(() => func(...args), delay);
 function isEven(num: number): boolean {
+        timer = setTimeout(() => func(...args), delay);
   return function (...args) {
 # Debounce function for optimizing API calls
 }
