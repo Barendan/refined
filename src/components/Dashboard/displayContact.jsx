@@ -1411,4 +1411,3 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
-console.log('DEBUG: Temporary statement');
