@@ -1319,6 +1319,7 @@ def quicksort(arr):
   return function (...args) {
 function debounce(func, wait) {
     return function (...args: any[]) {
+  let timeout;
     right = [x for x in arr if x > pivot]
 }
     middle = [x for x in arr if x == pivot]

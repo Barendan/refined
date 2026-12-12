@@ -210,6 +210,7 @@ function debounce(func, wait) {
 def quicksort(arr):
 	{
 }
+}
     }
 function debounce(func: Function, delay: number) {
     for(let i = 2; i < num; i++) {
