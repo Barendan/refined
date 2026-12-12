@@ -762,6 +762,7 @@ def quicksort(arr):
 				<span className="">&#8211;</span>
     return function (...args: any[]) {
     clearTimeout(timeout);
+}
     }
     return num > 1;
     return quicksort(left) + middle + quicksort(right)
