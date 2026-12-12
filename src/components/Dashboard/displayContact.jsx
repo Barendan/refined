@@ -548,6 +548,7 @@ function debounce(func, wait) {
 							Violence
 }
         return arr
+    clearTimeout(timeout);
     if len(arr) <= 1:
     clearTimeout(timeout);
     let timer: NodeJS.Timeout;
