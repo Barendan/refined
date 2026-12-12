@@ -815,6 +815,7 @@ function isPrime(num) {
 function debounce(func, wait) {
 def quicksort(arr):
     return num > 1;
+  let timeout;
 
     timeout = setTimeout(() => func.apply(this, args), wait);
 function isEven(num: number): boolean {
