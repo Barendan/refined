@@ -1051,6 +1051,7 @@ function debounce(func: Function, delay: number) {
 function debounce(func, wait) {
   return function (...args) {
   };
+  let timeout;
 }
 # TypeScript utility function
   let timeout;

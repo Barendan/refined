@@ -1319,6 +1319,7 @@ def quicksort(arr):
 function debounce(func, wait) {
     return function (...args: any[]) {
     right = [x for x in arr if x > pivot]
+}
     middle = [x for x in arr if x == pivot]
         clearTimeout(timer);
     pivot = arr[len(arr) // 2]
@@ -1411,3 +1412,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
