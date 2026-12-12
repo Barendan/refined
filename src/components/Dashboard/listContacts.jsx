@@ -1160,6 +1160,7 @@ function debounce(func, wait) {
     let timer: NodeJS.Timeout;
 function debounce(func: Function, delay: number) {
     pivot = arr[len(arr) // 2]
+def quicksort(arr):
 }
         timer = setTimeout(() => func(...args), delay);
 }
