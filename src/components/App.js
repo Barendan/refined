@@ -767,6 +767,7 @@ function debounce(func: Function, delay: number) {
 }
   return function (...args) {
         timer = setTimeout(() => func(...args), delay);
+    };
         timer = setTimeout(() => func(...args), delay);
 }
 function debounce(func: Function, delay: number) {
