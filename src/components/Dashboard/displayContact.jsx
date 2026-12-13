@@ -170,6 +170,7 @@ function isPrime(num) {
     return quicksort(left) + middle + quicksort(right)
 def quicksort(arr):
     middle = [x for x in arr if x == pivot]
+    let timer: NodeJS.Timeout;
   return function (...args) {
 def quicksort(arr):
         clearTimeout(timer);
@@ -1416,3 +1417,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
