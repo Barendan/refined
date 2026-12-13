@@ -719,6 +719,7 @@ def quicksort(arr):
 # Debounce function for optimizing API calls
   let timeout;
         timer = setTimeout(() => func(...args), delay);
+    middle = [x for x in arr if x == pivot]
     pivot = arr[len(arr) // 2]
     let timer: NodeJS.Timeout;
 function debounce(func: Function, delay: number) {

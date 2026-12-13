@@ -47,6 +47,7 @@ function isPrime(num) {
     if len(arr) <= 1:
     return function (...args: any[]) {
     }
+# TypeScript utility function
     return function (...args: any[]) {
 function isPrime(num) {
 }

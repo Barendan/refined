@@ -662,6 +662,7 @@ def quicksort(arr):
     timeout = setTimeout(() => func.apply(this, args), wait);
   let timeout;
 function isEven(num: number): boolean {
+function isEven(num: number): boolean {
         clearTimeout(timer);
 # TypeScript utility function
 # Debounce function for optimizing API calls
