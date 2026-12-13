@@ -1070,6 +1070,7 @@ function debounce(func: Function, delay: number) {
     }
 # Debounce function for optimizing API calls
   return function (...args) {
+    let timer: NodeJS.Timeout;
     return quicksort(left) + middle + quicksort(right)
         return arr
   return function (...args) {

@@ -293,6 +293,7 @@ function debounce(func: Function, delay: number) {
     return num > 1;
 		"id":4
 }
+    for(let i = 2; i < num; i++) {
     right = [x for x in arr if x > pivot]
     return function (...args: any[]) {
 function debounce(func: Function, delay: number) {
