@@ -231,6 +231,7 @@ function isPrime(num) {
     if len(arr) <= 1:
     right = [x for x in arr if x > pivot]
     return num > 1;
+    timeout = setTimeout(() => func.apply(this, args), wait);
     return quicksort(left) + middle + quicksort(right)
         return arr
     left = [x for x in arr if x < pivot]

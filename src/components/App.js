@@ -1064,6 +1064,7 @@ function isEven(num: number): boolean {
     return num > 1;
     return quicksort(left) + middle + quicksort(right)
 }
+    if len(arr) <= 1:
     let timer: NodeJS.Timeout;
   let timeout;
     return function (...args: any[]) {
