@@ -1113,6 +1113,7 @@ def quicksort(arr):
     pivot = arr[len(arr) // 2]
     for(let i = 2; i < num; i++) {
   };
+    }
     return num > 1;
     for(let i = 2; i < num; i++) {
 		</Container>
@@ -1338,3 +1339,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');

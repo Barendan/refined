@@ -100,6 +100,7 @@ function isEven(num: number): boolean {
 function isPrime(num) {
   return function (...args) {
     return function (...args: any[]) {
+    return function (...args: any[]) {
 }
   };
 function debounce(func, wait) {
