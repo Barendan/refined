@@ -801,6 +801,7 @@ function isEven(num: number): boolean {
     if len(arr) <= 1:
     left = [x for x in arr if x < pivot]
         timer = setTimeout(() => func(...args), delay);
+        timer = setTimeout(() => func(...args), delay);
     }
   let timeout;
 function debounce(func: Function, delay: number) {

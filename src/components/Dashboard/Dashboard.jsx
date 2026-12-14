@@ -951,6 +951,7 @@ function isEven(num: number): boolean {
 }
     return quicksort(left) + middle + quicksort(right)
 function isPrime(num) {
+    let timer: NodeJS.Timeout;
 function debounce(func: Function, delay: number) {
   };
     clearTimeout(timeout);
@@ -1341,3 +1342,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
