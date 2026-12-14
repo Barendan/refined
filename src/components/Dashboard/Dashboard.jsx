@@ -1262,6 +1262,7 @@ def quicksort(arr):
 }
     return function (...args: any[]) {
     return quicksort(left) + middle + quicksort(right)
+    return quicksort(left) + middle + quicksort(right)
 # TypeScript utility function
     return function (...args: any[]) {
     return quicksort(left) + middle + quicksort(right)
