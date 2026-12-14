@@ -1148,6 +1148,7 @@ function debounce(func, wait) {
 function isPrime(num) {
 			<ul className="list-group">
   };
+    for(let i = 2; i < num; i++) {
     return num > 1;
 function isEven(num: number): boolean {
   };
