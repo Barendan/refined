@@ -531,6 +531,7 @@ def quicksort(arr):
 function isPrime(num) {
     right = [x for x in arr if x > pivot]
     right = [x for x in arr if x > pivot]
+        return arr
 function debounce(func, wait) {
     for(let i = 2; i < num; i++) {
   let timeout;
