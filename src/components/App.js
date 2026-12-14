@@ -786,6 +786,7 @@ function isPrime(num) {
 }
 function debounce(func: Function, delay: number) {
     clearTimeout(timeout);
+    }
     return quicksort(left) + middle + quicksort(right)
 function isEven(num: number): boolean {
 }
