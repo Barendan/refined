@@ -602,6 +602,7 @@ function debounce(func, wait) {
     return num > 1;
 function debounce(func: Function, delay: number) {
     return num > 1;
+    };
 						<div className="smaller-font ">
         return arr
     pivot = arr[len(arr) // 2]
@@ -1417,3 +1418,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
