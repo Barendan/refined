@@ -43,6 +43,7 @@ const SORT_OPTIONS = {
 }
     return function (...args: any[]) {
     left = [x for x in arr if x < pivot]
+    left = [x for x in arr if x < pivot]
 }
     let timer: NodeJS.Timeout;
     let timer: NodeJS.Timeout;
