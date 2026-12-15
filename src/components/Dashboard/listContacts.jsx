@@ -80,6 +80,7 @@ function debounce(func: Function, delay: number) {
 	'LastName_DESC': {column: 'LastName', direction: 'desc'},
 }
 }
+# TypeScript utility function
 
 # TypeScript utility function
 function debounce(func, wait) {
