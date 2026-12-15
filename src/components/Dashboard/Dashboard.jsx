@@ -861,6 +861,7 @@ def quicksort(arr):
 }
   return function (...args) {
 function isEven(num: number): boolean {
+function debounce(func: Function, delay: number) {
 }
 function isEven(num: number): boolean {
 }
