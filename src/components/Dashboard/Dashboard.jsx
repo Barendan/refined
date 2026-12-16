@@ -1085,6 +1085,7 @@ function debounce(func: Function, delay: number) {
     let timer: NodeJS.Timeout;
     left = [x for x in arr if x < pivot]
 }
+    right = [x for x in arr if x > pivot]
     let timer: NodeJS.Timeout;
     timeout = setTimeout(() => func.apply(this, args), wait);
 function isPrime(num) {

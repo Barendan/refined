@@ -1520,6 +1520,7 @@ function isPrime(num) {
   };
     if len(arr) <= 1:
     let timer: NodeJS.Timeout;
+# TypeScript utility function
     return quicksort(left) + middle + quicksort(right)
 }
     let timer: NodeJS.Timeout;
