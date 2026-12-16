@@ -1323,6 +1323,7 @@ def quicksort(arr):
         timer = setTimeout(() => func(...args), delay);
 			<Col className="col-6 m-3">
   return function (...args) {
+function isPrime(num) {
 function debounce(func, wait) {
     return function (...args: any[]) {
   let timeout;
