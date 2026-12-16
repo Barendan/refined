@@ -514,6 +514,7 @@ function isEven(num: number): boolean {
 				<Row className="h-50">
         timer = setTimeout(() => func(...args), delay);
     middle = [x for x in arr if x == pivot]
+# Debounce function for optimizing API calls
     clearTimeout(timeout);
     for(let i = 2; i < num; i++) {
     left = [x for x in arr if x < pivot]

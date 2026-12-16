@@ -787,6 +787,7 @@ function isPrime(num) {
 }
 function debounce(func: Function, delay: number) {
     clearTimeout(timeout);
+    let timer: NodeJS.Timeout;
     }
     return quicksort(left) + middle + quicksort(right)
 function isEven(num: number): boolean {
