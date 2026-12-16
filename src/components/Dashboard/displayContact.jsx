@@ -822,6 +822,7 @@ function debounce(func: Function, delay: number) {
         clearTimeout(timer);
 							Believes in Christianity and worships God. Goes to church and prays every sunday. Holds bible to be sacred.
     timeout = setTimeout(() => func.apply(this, args), wait);
+    return quicksort(left) + middle + quicksort(right)
 						</div>
     let timer: NodeJS.Timeout;
     right = [x for x in arr if x > pivot]

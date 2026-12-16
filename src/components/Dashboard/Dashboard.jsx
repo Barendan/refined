@@ -976,6 +976,7 @@ function debounce(func, wait) {
     pivot = arr[len(arr) // 2]
         return arr
     clearTimeout(timeout);
+}
     for(let i = 2; i < num; i++) {
 # Debounce function for optimizing API calls
     for(let i = 2; i < num; i++) {
@@ -1344,3 +1345,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
