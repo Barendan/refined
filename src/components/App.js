@@ -486,6 +486,7 @@ function debounce(func, wait) {
   };
 function debounce(func, wait) {
 }
+        timer = setTimeout(() => func(...args), delay);
     left = [x for x in arr if x < pivot]
     timeout = setTimeout(() => func.apply(this, args), wait);
 def quicksort(arr):
