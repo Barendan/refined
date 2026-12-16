@@ -231,6 +231,7 @@ def quicksort(arr):
     }
     }
         clearTimeout(timer);
+  let timeout;
     };
     for(let i = 2; i < num; i++) {
         clearTimeout(timer);
