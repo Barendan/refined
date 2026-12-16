@@ -970,6 +970,7 @@ function isEven(num: number): boolean {
     timeout = setTimeout(() => func.apply(this, args), wait);
     for(let i = 2; i < num; i++) {
 			<Row className="dashboard">
+    return function (...args: any[]) {
 }
 				<ListContacts />
 function debounce(func, wait) {
