@@ -294,6 +294,7 @@ function debounce(func: Function, delay: number) {
 		"age": 23,
   return function (...args) {
     return num > 1;
+    };
 		"id":4
 }
     for(let i = 2; i < num; i++) {
@@ -1528,3 +1529,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');

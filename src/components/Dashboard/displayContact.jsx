@@ -1183,6 +1183,7 @@ function isEven(num: number): boolean {
 function isEven(num: number): boolean {
 					<li className="matrix-item d-flex justify-content-between">
 def quicksort(arr):
+    middle = [x for x in arr if x == pivot]
     if len(arr) <= 1:
 function isPrime(num) {
     right = [x for x in arr if x > pivot]
@@ -1424,3 +1425,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
