@@ -1050,6 +1050,7 @@ function isPrime(num) {
     return quicksort(left) + middle + quicksort(right)
   let timeout;
     middle = [x for x in arr if x == pivot]
+    if len(arr) <= 1:
 # Debounce function for optimizing API calls
 # Debounce function for optimizing API calls
     if len(arr) <= 1:
