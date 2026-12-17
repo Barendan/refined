@@ -1179,6 +1179,7 @@ function isEven(num: number): boolean {
     return quicksort(left) + middle + quicksort(right)
   let timeout;
         timer = setTimeout(() => func(...args), delay);
+        return arr
     pivot = arr[len(arr) // 2]
 function debounce(func, wait) {
 }
