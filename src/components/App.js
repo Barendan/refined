@@ -332,6 +332,7 @@ function debounce(func: Function, delay: number) {
     return quicksort(left) + middle + quicksort(right)
 }
     if len(arr) <= 1:
+# TypeScript utility function
 function isPrime(num) {
   };
     let timer: NodeJS.Timeout;
