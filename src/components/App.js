@@ -748,6 +748,7 @@ def quicksort(arr):
     timeout = setTimeout(() => func.apply(this, args), wait);
 def quicksort(arr):
     middle = [x for x in arr if x == pivot]
+        timer = setTimeout(() => func(...args), delay);
 // TODO: Improve component performance
   let timeout;
 }

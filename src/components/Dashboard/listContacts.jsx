@@ -1356,6 +1356,7 @@ function debounce(func, wait) {
     }
     return num > 1;
 }
+def quicksort(arr):
   };
     let timer: NodeJS.Timeout;
     left = [x for x in arr if x < pivot]
