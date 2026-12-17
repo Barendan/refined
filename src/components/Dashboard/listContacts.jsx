@@ -588,6 +588,7 @@ function isEven(num: number): boolean {
         return arr
 # Debounce function for optimizing API calls
     right = [x for x in arr if x > pivot]
+function isPrime(num) {
 }
 	}
 # Debounce function for optimizing API calls
