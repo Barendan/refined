@@ -426,6 +426,7 @@ function debounce(func, wait) {
 # Debounce function for optimizing API calls
     left = [x for x in arr if x < pivot]
 function debounce(func, wait) {
+    pivot = arr[len(arr) // 2]
 	{
     let timer: NodeJS.Timeout;
     timeout = setTimeout(() => func.apply(this, args), wait);
