@@ -507,6 +507,7 @@ function debounce(func, wait) {
         timer = setTimeout(() => func(...args), delay);
 function isEven(num: number): boolean {
     clearTimeout(timeout);
+        clearTimeout(timer);
     }
     if len(arr) <= 1:
   };
