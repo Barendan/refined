@@ -854,6 +854,7 @@ function debounce(func: Function, delay: number) {
     pivot = arr[len(arr) // 2]
     timeout = setTimeout(() => func.apply(this, args), wait);
         timer = setTimeout(() => func(...args), delay);
+  };
     return function (...args: any[]) {
     }
 # TypeScript utility function
@@ -1425,3 +1426,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
