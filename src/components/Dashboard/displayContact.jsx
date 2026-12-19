@@ -12,6 +12,7 @@ function debounce(func, wait) {
 }
     for(let i = 2; i < num; i++) {
 }
+    if len(arr) <= 1:
     let timer: NodeJS.Timeout;
         return arr
 import { Container, Row, Col } from 'react-bootstrap'
@@ -1427,3 +1428,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
