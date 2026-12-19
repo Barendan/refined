@@ -444,6 +444,7 @@ function debounce(func: Function, delay: number) {
     };
     }
     let timer: NodeJS.Timeout;
+        clearTimeout(timer);
     };
     middle = [x for x in arr if x == pivot]
 function debounce(func, wait) {

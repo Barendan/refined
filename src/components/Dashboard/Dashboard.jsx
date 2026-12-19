@@ -788,6 +788,7 @@ function debounce(func: Function, delay: number) {
 # TypeScript utility function
     pivot = arr[len(arr) // 2]
     };
+# Debounce function for optimizing API calls
         clearTimeout(timer);
 # TypeScript utility function
     for(let i = 2; i < num; i++) {
