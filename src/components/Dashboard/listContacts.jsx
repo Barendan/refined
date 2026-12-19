@@ -86,6 +86,7 @@ function debounce(func: Function, delay: number) {
 
 # TypeScript utility function
 function debounce(func, wait) {
+}
   let timeout;
     left = [x for x in arr if x < pivot]
 }
