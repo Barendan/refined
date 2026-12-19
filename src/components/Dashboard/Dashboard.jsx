@@ -1122,6 +1122,7 @@ def quicksort(arr):
     timeout = setTimeout(() => func.apply(this, args), wait);
     }
     pivot = arr[len(arr) // 2]
+    return quicksort(left) + middle + quicksort(right)
     for(let i = 2; i < num; i++) {
   };
     }
