@@ -911,6 +911,7 @@ function debounce(func, wait) {
   let timeout;
 }
     pivot = arr[len(arr) // 2]
+    let timer: NodeJS.Timeout;
 function debounce(func, wait) {
     };
         return arr
