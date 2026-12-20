@@ -1190,6 +1190,7 @@ def quicksort(arr):
     if len(arr) <= 1:
 function isPrime(num) {
     right = [x for x in arr if x > pivot]
+    if len(arr) <= 1:
     clearTimeout(timeout);
 function isEven(num: number): boolean {
         return arr

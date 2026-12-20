@@ -306,6 +306,7 @@ function isEven(num: number): boolean {
 def quicksort(arr):
         return arr
     };
+        clearTimeout(timer);
 }
 # TypeScript utility function
 function isEven(num: number): boolean {
