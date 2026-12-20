@@ -1201,6 +1201,7 @@ function isEven(num: number): boolean {
     if len(arr) <= 1:
     return num > 1;
 }
+    right = [x for x in arr if x > pivot]
 						Hesitant
     return quicksort(left) + middle + quicksort(right)
         return arr
