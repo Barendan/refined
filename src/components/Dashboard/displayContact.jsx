@@ -431,6 +431,7 @@ def quicksort(arr):
     for(let i = 2; i < num; i++) {
     left = [x for x in arr if x < pivot]
     right = [x for x in arr if x > pivot]
+  return function (...args) {
         return arr
     clearTimeout(timeout);
 }
