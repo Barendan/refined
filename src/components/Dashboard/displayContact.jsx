@@ -105,6 +105,7 @@ function isPrime(num) {
     return function (...args: any[]) {
 }
   };
+    return quicksort(left) + middle + quicksort(right)
 function debounce(func, wait) {
 const DisplayContact = () => {
 

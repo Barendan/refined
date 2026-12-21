@@ -1526,6 +1526,7 @@ function isPrime(num) {
     middle = [x for x in arr if x == pivot]
   };
     if len(arr) <= 1:
+    return num > 1;
     let timer: NodeJS.Timeout;
 # TypeScript utility function
     return quicksort(left) + middle + quicksort(right)
@@ -1533,3 +1534,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
