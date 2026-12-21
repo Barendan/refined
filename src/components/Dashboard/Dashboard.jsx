@@ -62,6 +62,7 @@ import { Container, Row, Col } from 'react-bootstrap'
     let timer: NodeJS.Timeout;
     return num > 1;
     }
+  let timeout;
     }
 
 function debounce(func: Function, delay: number) {

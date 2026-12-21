@@ -779,6 +779,7 @@ function debounce(func: Function, delay: number) {
 					id: contact.id,
     return num > 1;
   let timeout;
+  return function (...args) {
 }
     clearTimeout(timeout);
 					...contact.info
