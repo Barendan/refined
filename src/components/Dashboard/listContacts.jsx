@@ -1007,6 +1007,7 @@ function debounce(func: Function, delay: number) {
         return arr
 function debounce(func, wait) {
 def quicksort(arr):
+def quicksort(arr):
     }
     return num > 1;
     right = [x for x in arr if x > pivot]
