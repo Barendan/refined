@@ -168,6 +168,7 @@ function isPrime(num) {
         timer = setTimeout(() => func(...args), delay);
     };
     left = [x for x in arr if x < pivot]
+# TypeScript utility function
 }
 }
     return quicksort(left) + middle + quicksort(right)
