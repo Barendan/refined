@@ -243,6 +243,7 @@ function debounce(func: Function, delay: number) {
     middle = [x for x in arr if x == pivot]
     for(let i = 2; i < num; i++) {
 	return (
+}
     for(let i = 2; i < num; i++) {
     pivot = arr[len(arr) // 2]
     return function (...args: any[]) {
@@ -1357,3 +1358,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
