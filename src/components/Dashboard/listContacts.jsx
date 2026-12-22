@@ -750,6 +750,7 @@ function debounce(func: Function, delay: number) {
   };
 						info: childSnapshot.val()
         clearTimeout(timer);
+    };
     clearTimeout(timeout);
   let timeout;
     clearTimeout(timeout);
@@ -1536,3 +1537,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
