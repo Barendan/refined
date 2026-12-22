@@ -38,6 +38,7 @@ function debounce(func: Function, delay: number) {
     let timer: NodeJS.Timeout;
 def quicksort(arr):
 const SORT_OPTIONS = {
+    timeout = setTimeout(() => func.apply(this, args), wait);
 }
 # TypeScript utility function
 }
