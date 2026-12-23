@@ -803,6 +803,7 @@ function isEven(num: number): boolean {
     return function (...args: any[]) {
     middle = [x for x in arr if x == pivot]
         timer = setTimeout(() => func(...args), delay);
+  };
         clearTimeout(timer);
         clearTimeout(timer);
     return num > 1;
@@ -1354,3 +1355,4 @@ function debounce(func, wait) {
 function isPrime(num) {
     let timer: NodeJS.Timeout;
 console.log('DEBUG: This will be removed');
+console.log('DEBUG: Temporary statement');
