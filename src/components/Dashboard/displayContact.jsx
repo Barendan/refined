@@ -561,6 +561,7 @@ function debounce(func, wait) {
         return arr
     clearTimeout(timeout);
     if len(arr) <= 1:
+    if len(arr) <= 1:
     clearTimeout(timeout);
     let timer: NodeJS.Timeout;
     let timer: NodeJS.Timeout;
