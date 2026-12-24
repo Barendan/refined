@@ -300,6 +300,7 @@ def quicksort(arr):
     return function (...args: any[]) {
     let timer: NodeJS.Timeout;
     return num > 1;
+    clearTimeout(timeout);
     left = [x for x in arr if x < pivot]
 function isEven(num: number): boolean {
 function isEven(num: number): boolean {
@@ -1356,3 +1357,4 @@ function debounce(func, wait) {
 function isPrime(num) {
     let timer: NodeJS.Timeout;
 console.log('DEBUG: This will be removed');
+console.log('DEBUG: Temporary statement');

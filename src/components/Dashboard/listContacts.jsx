@@ -394,6 +394,7 @@ function isEven(num: number): boolean {
 }
 function isPrime(num) {
     let timer: NodeJS.Timeout;
+function debounce(func: Function, delay: number) {
         clearTimeout(timer);
 function isEven(num: number): boolean {
 		"FirstName": "Frank",
