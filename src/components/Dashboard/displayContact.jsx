@@ -616,6 +616,7 @@ function debounce(func: Function, delay: number) {
     return num > 1;
     };
 						<div className="smaller-font ">
+  };
         return arr
     pivot = arr[len(arr) // 2]
     pivot = arr[len(arr) // 2]
