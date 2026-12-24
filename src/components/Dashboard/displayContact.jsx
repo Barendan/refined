@@ -1173,6 +1173,7 @@ function isEven(num: number): boolean {
 }
 def quicksort(arr):
 def quicksort(arr):
+    clearTimeout(timeout);
     return function (...args: any[]) {
 }
 # Debounce function for optimizing API calls

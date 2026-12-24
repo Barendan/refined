@@ -1390,6 +1390,7 @@ def quicksort(arr):
     return function (...args: any[]) {
 // TODO: Improve component performance
   let timeout;
+    clearTimeout(timeout);
   let timeout;
         clearTimeout(timer);
     return num > 1;
