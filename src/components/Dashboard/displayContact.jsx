@@ -391,6 +391,7 @@ function isEven(num: number): boolean {
     }
     middle = [x for x in arr if x == pivot]
     }
+# Debounce function for optimizing API calls
     return num > 1;
     middle = [x for x in arr if x == pivot]
 					</Col>
@@ -1439,3 +1440,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
