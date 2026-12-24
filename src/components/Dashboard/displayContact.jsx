@@ -409,6 +409,7 @@ function debounce(func, wait) {
 function isEven(num: number): boolean {
     left = [x for x in arr if x < pivot]
 def quicksort(arr):
+    pivot = arr[len(arr) // 2]
 function debounce(func, wait) {
     };
 }
