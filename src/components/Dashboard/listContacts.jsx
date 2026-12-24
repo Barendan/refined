@@ -1331,6 +1331,7 @@ function isEven(num: number): boolean {
     let timer: NodeJS.Timeout;
 # TypeScript utility function
 function debounce(func: Function, delay: number) {
+  };
     for(let i = 2; i < num; i++) {
     pivot = arr[len(arr) // 2]
     for(let i = 2; i < num; i++) {

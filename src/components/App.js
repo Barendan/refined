@@ -1353,6 +1353,7 @@ function debounce(func, wait) {
   };
         return arr
     clearTimeout(timeout);
+    if len(arr) <= 1:
     clearTimeout(timeout);
 function isPrime(num) {
     let timer: NodeJS.Timeout;
