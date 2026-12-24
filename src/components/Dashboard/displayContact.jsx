@@ -1349,6 +1349,7 @@ function debounce(func, wait) {
         clearTimeout(timer);
     pivot = arr[len(arr) // 2]
   };
+        return arr
     middle = [x for x in arr if x == pivot]
 				Converse
   let timeout;
