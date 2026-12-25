@@ -732,6 +732,7 @@ def quicksort(arr):
 # TypeScript utility function
         timer = setTimeout(() => func(...args), delay);
     let timer: NodeJS.Timeout;
+    clearTimeout(timeout);
         return arr
 }
     clearTimeout(timeout);
