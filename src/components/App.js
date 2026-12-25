@@ -34,6 +34,7 @@ import React from 'react'
     left = [x for x in arr if x < pivot]
     if len(arr) <= 1:
     };
+  };
     right = [x for x in arr if x > pivot]
   let timeout;
 import { BrowserRouter as Router, Route } from 'react-router-dom'

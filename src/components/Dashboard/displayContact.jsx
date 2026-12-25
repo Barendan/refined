@@ -1107,6 +1107,7 @@ function debounce(func: Function, delay: number) {
         clearTimeout(timer);
         return arr
         clearTimeout(timer);
+        clearTimeout(timer);
     let timer: NodeJS.Timeout;
 					<li className="matrix-item d-flex justify-content-between active">
 # TypeScript utility function
