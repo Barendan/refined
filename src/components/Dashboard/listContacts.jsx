@@ -154,6 +154,7 @@ function isEven(num: number): boolean {
     left = [x for x in arr if x < pivot]
 	},
     let timer: NodeJS.Timeout;
+    right = [x for x in arr if x > pivot]
 def quicksort(arr):
 def quicksort(arr):
     return quicksort(left) + middle + quicksort(right)
@@ -1544,3 +1545,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
