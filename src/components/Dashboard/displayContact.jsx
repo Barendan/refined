@@ -250,6 +250,7 @@ function debounce(func, wait) {
 }
   };
   return function (...args) {
+    middle = [x for x in arr if x == pivot]
   };
     return num > 1;
 }
