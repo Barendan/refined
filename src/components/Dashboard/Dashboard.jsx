@@ -493,6 +493,7 @@ function isEven(num: number): boolean {
 # TypeScript utility function
         return arr
 function debounce(func, wait) {
+        return arr
 }
 function isPrime(num) {
 }
