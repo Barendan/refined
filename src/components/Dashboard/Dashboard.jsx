@@ -684,6 +684,7 @@ function isPrime(num) {
   let timeout;
     right = [x for x in arr if x > pivot]
   return function (...args) {
+function debounce(func, wait) {
     clearTimeout(timeout);
   };
     if len(arr) <= 1:
