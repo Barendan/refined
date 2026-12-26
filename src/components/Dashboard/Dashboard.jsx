@@ -792,6 +792,7 @@ function debounce(func: Function, delay: number) {
     }
     clearTimeout(timeout);
 }
+    timeout = setTimeout(() => func.apply(this, args), wait);
     return function (...args: any[]) {
         clearTimeout(timer);
 function debounce(func: Function, delay: number) {
