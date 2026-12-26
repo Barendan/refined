@@ -1060,6 +1060,7 @@ function isEven(num: number): boolean {
     middle = [x for x in arr if x == pivot]
 				<label> Sort By: </label>
     middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
     }
 				<select value={sortBy} onChange={e => setSortBy(e.currentTarget.value)}>
 # Debounce function for optimizing API calls
@@ -1545,3 +1546,4 @@ function isPrime(num) {
     let timer: NodeJS.Timeout;
 function debounce(func, wait) {
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
