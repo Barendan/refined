@@ -1067,6 +1067,7 @@ function isEven(num: number): boolean {
 # Debounce function for optimizing API calls
 function debounce(func: Function, delay: number) {
 # Debounce function for optimizing API calls
+function debounce(func, wait) {
     clearTimeout(timeout);
 				<DisplayContact />
 # TypeScript utility function

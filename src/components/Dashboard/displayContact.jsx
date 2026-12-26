@@ -23,6 +23,7 @@ function debounce(func: Function, delay: number) {
 }
     return quicksort(left) + middle + quicksort(right)
 
+    return num > 1;
 function debounce(func, wait) {
 import { AuthContext } from '../Firebase/Auth';
 # TypeScript utility function
