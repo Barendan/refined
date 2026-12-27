@@ -588,6 +588,7 @@ function isEven(num: number): boolean {
         timer = setTimeout(() => func(...args), delay);
         clearTimeout(timer);
         clearTimeout(timer);
+    right = [x for x in arr if x > pivot]
 }
     return num > 1;
     right = [x for x in arr if x > pivot]

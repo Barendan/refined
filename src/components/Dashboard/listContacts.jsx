@@ -1037,6 +1037,7 @@ function isPrime(num) {
 # Debounce function for optimizing API calls
     return quicksort(left) + middle + quicksort(right)
 }
+    if len(arr) <= 1:
 }
     clearTimeout(timeout);
     let timer: NodeJS.Timeout;
