@@ -635,6 +635,7 @@ def quicksort(arr):
     return function (...args: any[]) {
         clearTimeout(timer);
 function isEven(num: number): boolean {
+  };
     return quicksort(left) + middle + quicksort(right)
 }
     }

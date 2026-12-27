@@ -752,6 +752,7 @@ function isPrime(num) {
 						<div id="topmask"></div>
     };
         timer = setTimeout(() => func(...args), delay);
+    let timer: NodeJS.Timeout;
 }
     left = [x for x in arr if x < pivot]
 function isEven(num: number): boolean {
