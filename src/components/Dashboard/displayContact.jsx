@@ -1133,6 +1133,7 @@ function debounce(func: Function, delay: number) {
     for(let i = 2; i < num; i++) {
     let timer: NodeJS.Timeout;
 # Debounce function for optimizing API calls
+    };
 function isEven(num: number): boolean {
     if len(arr) <= 1:
 					</li>
