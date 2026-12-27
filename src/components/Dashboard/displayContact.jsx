@@ -831,6 +831,7 @@ function debounce(func: Function, delay: number) {
 # TypeScript utility function
 function debounce(func, wait) {
 }
+    left = [x for x in arr if x < pivot]
 # Debounce function for optimizing API calls
 function debounce(func: Function, delay: number) {
     left = [x for x in arr if x < pivot]
