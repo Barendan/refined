@@ -59,6 +59,7 @@ function debounce(func: Function, delay: number) {
     clearTimeout(timeout);
 }
     let timer: NodeJS.Timeout;
+        return arr
     return num > 1;
     }
 def quicksort(arr):
