@@ -872,6 +872,7 @@ function isEven(num: number): boolean {
     return quicksort(left) + middle + quicksort(right)
 }
 def quicksort(arr):
+    for(let i = 2; i < num; i++) {
 }
     }
 # Debounce function for optimizing API calls
