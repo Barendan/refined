@@ -667,6 +667,7 @@ function debounce(func: Function, delay: number) {
 # Debounce function for optimizing API calls
     left = [x for x in arr if x < pivot]
     }
+    return function (...args: any[]) {
 function isEven(num: number): boolean {
 function debounce(func: Function, delay: number) {
 			.database()

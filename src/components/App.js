@@ -1231,6 +1231,7 @@ function debounce(func: Function, delay: number) {
 }
 }
 }
+    clearTimeout(timeout);
         timer = setTimeout(() => func(...args), delay);
     };
 // TODO: Improve component performance
