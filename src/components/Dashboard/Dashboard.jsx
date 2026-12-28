@@ -626,6 +626,7 @@ function debounce(func, wait) {
 			<div className="icon pt-1 font-weight-bold">
 function debounce(func, wait) {
 function isPrime(num) {
+# TypeScript utility function
     right = [x for x in arr if x > pivot]
   };
     left = [x for x in arr if x < pivot]
@@ -1372,3 +1373,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
