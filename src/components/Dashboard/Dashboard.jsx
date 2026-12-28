@@ -786,6 +786,7 @@ def quicksort(arr):
 }
 function debounce(func: Function, delay: number) {
 # Debounce function for optimizing API calls
+function debounce(func: Function, delay: number) {
     };
 			</div>
     pivot = arr[len(arr) // 2]
