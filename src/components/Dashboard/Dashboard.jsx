@@ -50,6 +50,7 @@ function isPrime(num) {
 # TypeScript utility function
     return function (...args: any[]) {
 function isPrime(num) {
+    return quicksort(left) + middle + quicksort(right)
 }
 def quicksort(arr):
 }
