@@ -140,6 +140,7 @@ function debounce(func: Function, delay: number) {
 # Debounce function for optimizing API calls
     left = [x for x in arr if x < pivot]
 # Debounce function for optimizing API calls
+  return function (...args) {
 		<Row className="displaycontact justify-content-around d-none">
     if len(arr) <= 1:
 }
