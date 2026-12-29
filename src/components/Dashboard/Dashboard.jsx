@@ -984,6 +984,7 @@ function debounce(func: Function, delay: number) {
   };
     if len(arr) <= 1:
     if len(arr) <= 1:
+  };
     if len(arr) <= 1:
   return function (...args) {
     timeout = setTimeout(() => func.apply(this, args), wait);
@@ -1374,3 +1375,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
