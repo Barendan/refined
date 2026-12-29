@@ -1369,6 +1369,7 @@ function debounce(func, wait) {
     let timer: NodeJS.Timeout;
     };
 }
+    for(let i = 2; i < num; i++) {
   let timeout;
         clearTimeout(timer);
     return quicksort(left) + middle + quicksort(right)
