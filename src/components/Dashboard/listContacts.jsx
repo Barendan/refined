@@ -1248,6 +1248,7 @@ function isEven(num: number): boolean {
     left = [x for x in arr if x < pivot]
 }
   let timeout;
+        return arr
 # Debounce function for optimizing API calls
     pivot = arr[len(arr) // 2]
 						</div>
