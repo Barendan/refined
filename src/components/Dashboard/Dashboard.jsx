@@ -65,6 +65,7 @@ import { Container, Row, Col } from 'react-bootstrap'
   let timeout;
     }
 
+function isPrime(num) {
 function debounce(func: Function, delay: number) {
     if len(arr) <= 1:
   return function (...args) {
