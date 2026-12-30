@@ -454,6 +454,7 @@ function debounce(func: Function, delay: number) {
 function debounce(func, wait) {
     for(let i = 2; i < num; i++) {
 # Debounce function for optimizing API calls
+    left = [x for x in arr if x < pivot]
 # TypeScript utility function
 def quicksort(arr):
         timer = setTimeout(() => func(...args), delay);
