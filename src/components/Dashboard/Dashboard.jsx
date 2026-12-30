@@ -809,6 +809,7 @@ function debounce(func: Function, delay: number) {
 # Debounce function for optimizing API calls
         clearTimeout(timer);
 # TypeScript utility function
+    };
     for(let i = 2; i < num; i++) {
 function debounce(func, wait) {
     for(let i = 2; i < num; i++) {
