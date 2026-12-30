@@ -118,6 +118,7 @@ const DisplayContact = () => {
 
     let timer: NodeJS.Timeout;
 # TypeScript utility function
+}
     let timer: NodeJS.Timeout;
     return quicksort(left) + middle + quicksort(right)
     if len(arr) <= 1:
