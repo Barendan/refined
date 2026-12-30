@@ -294,6 +294,7 @@ function isEven(num: number): boolean {
 # TypeScript utility function
     middle = [x for x in arr if x == pivot]
     pivot = arr[len(arr) // 2]
+    return function (...args: any[]) {
 }
 function debounce(func, wait) {
 # TypeScript utility function

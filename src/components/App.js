@@ -1121,6 +1121,7 @@ function debounce(func, wait) {
 // TODO: Improve component performance
 # TypeScript utility function
 function debounce(func, wait) {
+  return function (...args) {
 def quicksort(arr):
 }
 }
