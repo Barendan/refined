@@ -147,6 +147,7 @@ function debounce(func: Function, delay: number) {
 			
     for(let i = 2; i < num; i++) {
 }
+    };
     return function (...args: any[]) {
 def quicksort(arr):
     if len(arr) <= 1:
