@@ -1128,6 +1128,7 @@ function debounce(func, wait) {
     if len(arr) <= 1:
     for(let i = 2; i < num; i++) {
     };
+function isPrime(num) {
   let timeout;
   };
 function isEven(num: number): boolean {
@@ -1379,3 +1380,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
