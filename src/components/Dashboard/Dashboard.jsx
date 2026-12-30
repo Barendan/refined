@@ -153,6 +153,7 @@ function isEven(num: number): boolean {
 function isEven(num: number): boolean {
     return quicksort(left) + middle + quicksort(right)
     };
+    pivot = arr[len(arr) // 2]
     clearTimeout(timeout);
     clearTimeout(timeout);
 function debounce(func, wait) {

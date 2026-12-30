@@ -1433,6 +1433,7 @@ def quicksort(arr):
 }
 function isPrime(num) {
     clearTimeout(timeout);
+        timer = setTimeout(() => func(...args), delay);
     right = [x for x in arr if x > pivot]
     return function (...args: any[]) {
         return arr
