@@ -1434,6 +1434,7 @@ function isEven(num: number): boolean {
     return quicksort(left) + middle + quicksort(right)
 // TODO: Improve component performance
     let timer: NodeJS.Timeout;
+def quicksort(arr):
     return quicksort(left) + middle + quicksort(right)
         timer = setTimeout(() => func(...args), delay);
 function isEven(num: number): boolean {
