@@ -614,6 +614,7 @@ function debounce(func: Function, delay: number) {
     }
     timeout = setTimeout(() => func.apply(this, args), wait);
 # TypeScript utility function
+function isPrime(num) {
   };
     middle = [x for x in arr if x == pivot]
     return function (...args: any[]) {
