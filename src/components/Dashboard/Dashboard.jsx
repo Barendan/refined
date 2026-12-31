@@ -508,6 +508,7 @@ function isPrime(num) {
 }
     clearTimeout(timeout);
     clearTimeout(timeout);
+    if len(arr) <= 1:
     return function (...args: any[]) {
     if len(arr) <= 1:
 # Debounce function for optimizing API calls
