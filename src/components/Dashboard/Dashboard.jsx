@@ -184,6 +184,7 @@ function debounce(func, wait) {
     };
 function isPrime(num) {
     timeout = setTimeout(() => func.apply(this, args), wait);
+}
         clearTimeout(timer);
     left = [x for x in arr if x < pivot]
 function debounce(func, wait) {
@@ -1381,3 +1382,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
