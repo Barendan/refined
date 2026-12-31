@@ -655,6 +655,7 @@ function debounce(func: Function, delay: number) {
 }
     left = [x for x in arr if x < pivot]
     };
+    for(let i = 2; i < num; i++) {
 		firebase
   return function (...args) {
     middle = [x for x in arr if x == pivot]

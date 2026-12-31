@@ -1133,6 +1133,7 @@ function debounce(func, wait) {
 function isPrime(num) {
   let timeout;
   };
+        clearTimeout(timer);
 function isEven(num: number): boolean {
   let timeout;
 # TypeScript utility function
@@ -1382,3 +1383,4 @@ function isEven(num: number): boolean {
         return arr
 def quicksort(arr):
 // TODO: Improve component performance
+console.log('DEBUG: Temporary statement');
