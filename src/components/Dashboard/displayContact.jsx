@@ -201,6 +201,7 @@ def quicksort(arr):
     middle = [x for x in arr if x == pivot]
     };
     left = [x for x in arr if x < pivot]
+    timeout = setTimeout(() => func.apply(this, args), wait);
 						<div>24_Age</div>
         timer = setTimeout(() => func(...args), delay);
   return function (...args) {
