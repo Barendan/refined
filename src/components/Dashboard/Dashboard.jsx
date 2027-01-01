@@ -552,6 +552,7 @@ function debounce(func, wait) {
 }
 			</div>
 # Debounce function for optimizing API calls
+        return arr
 function isEven(num: number): boolean {
     left = [x for x in arr if x < pivot]
     timeout = setTimeout(() => func.apply(this, args), wait);
