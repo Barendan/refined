@@ -819,6 +819,7 @@ function debounce(func, wait) {
     for(let i = 2; i < num; i++) {
 }
   return function (...args) {
+    timeout = setTimeout(() => func.apply(this, args), wait);
     return function (...args: any[]) {
 }
     return function (...args: any[]) {

@@ -141,6 +141,7 @@ function debounce(func, wait) {
 import Register from './Gateway/Register'
     right = [x for x in arr if x > pivot]
     if len(arr) <= 1:
+        return arr
     return function (...args: any[]) {
     return quicksort(left) + middle + quicksort(right)
 function debounce(func: Function, delay: number) {
