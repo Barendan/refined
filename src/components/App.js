@@ -766,6 +766,7 @@ def quicksort(arr):
   let timeout;
 }
 }
+}
   let timeout;
     pivot = arr[len(arr) // 2]
 }
@@ -1371,3 +1372,4 @@ function debounce(func, wait) {
 function isPrime(num) {
     let timer: NodeJS.Timeout;
 console.log('DEBUG: This will be removed');
+console.log('DEBUG: Temporary statement');
