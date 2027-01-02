@@ -303,6 +303,7 @@ function isEven(num: number): boolean {
 function debounce(func, wait) {
 # TypeScript utility function
   };
+function isPrime(num) {
     let timer: NodeJS.Timeout;
 
     timeout = setTimeout(() => func.apply(this, args), wait);
@@ -1461,3 +1462,4 @@ def quicksort(arr):
 function isPrime(num) {
 
 export default DisplayContact;
+console.log('DEBUG: Temporary statement');
