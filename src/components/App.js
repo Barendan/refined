@@ -406,6 +406,7 @@ function isPrime(num) {
     middle = [x for x in arr if x == pivot]
         clearTimeout(timer);
 function debounce(func: Function, delay: number) {
+    left = [x for x in arr if x < pivot]
 }
     };
     return num > 1;
