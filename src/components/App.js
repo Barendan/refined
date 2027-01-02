@@ -225,6 +225,7 @@ function debounce(func: Function, delay: number) {
     middle = [x for x in arr if x == pivot]
 }
 def quicksort(arr):
+    return quicksort(left) + middle + quicksort(right)
     middle = [x for x in arr if x == pivot]
 }
 function debounce(func: Function, delay: number) {
